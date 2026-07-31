@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">i
+    <title>Contact Us</title>
+</head>
+<body>
+<div class="topnav">
+        <a class="active" href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+    
+    </div><br>
+    
+<div class="pimg3">
+    <div class="ptext">
+        <span class="border trans">My Restaurent</span>
+    </div>
+</div>
+<br>
+
+<section>
+    <img class="mySlides" src="1.jpg" style="height:500px; width:1340px;">
+    <img class="mySlides" src="3.jpg" style="height:500px; width:1340px;">
+    <img class="mySlides" src="2.jpg" style="height:500px; width:1340px;">
+</section>
+
+<footer class="section section-dark">
+    <span>&copy; All rights reserved </span>
+</footer>
+
+<script>
+
+    var myIndex = 0;
+    carousel();
+
+    function carousel() {
+        var i;
+        var x = document.getElementsByClassName("mySlides");
+        for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";
+        }
+        myIndex++;
+        if (myIndex > x.length) { myIndex = 1 }
+        x[myIndex - 1].style.display = "block";
+        setTimeout(carousel, 3000);
+    }
+</script>
+
+</body>
+</html>
